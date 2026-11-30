@@ -118,12 +118,6 @@ sistema-eventos/
 
 O projeto tem como finalidade aplicar conhecimentos de desenvolvimento web, organização de código, autenticação de usuários e implementação de funcionalidades para gerenciamento de eventos.
 
-## Divisão de tarefas
-
-- **Agendamentos:** agendar, cancelar e "Meus agendamentos".
-- **Página inicial e integração visual:** página inicial, menu, CSS, JavaScript compartilhado e README.
-- **Autenticação:** login, cadastro e logout.
-- **Eventos:** cadastro, listagem e detalhes.
 
 ## Colaboradores
 
