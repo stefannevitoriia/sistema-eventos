@@ -19,7 +19,7 @@ A aplicação reúne autenticação de usuários, cadastro e listagem de eventos
 
 ## Tecnologias utilizadas
 
-- PHP (armazenamento em arquivos JSON)
+- PHP 
 - JavaScript
 - CSS
 - HTML
